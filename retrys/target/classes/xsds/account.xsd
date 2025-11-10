@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema elementFormDefault="qualified" version="1.0" targetNamespace="http://spring.retrys.com/model/account" xmlns:tns="http://spring.retrys.com/model/account" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="AccountRequest" type="tns:AccountRequest"/>
+
+  <xs:element name="AccountResponse" type="tns:AccountResponse"/>
+
+  <xs:complexType name="AccountRequest">
+    <xs:sequence>
+      <xs:element name="customerName" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="AccountResponse">
+    <xs:sequence>
+      <xs:element name="accountId" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>
+
